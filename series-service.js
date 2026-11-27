@@ -15,11 +15,10 @@ export function getById(series, id)
 {
     return series.find((show) => show.id === id);
 }
-export function getSeasonsCount(series)
+export function getSeasonsCount(series) 
 {
-    return series.map((show) => (
-        {title: show.title, seasonsCount: show.seasons.length,}
-    ));
+  return series.map((show) => ({title: show.title,seasons: show.seasons.length,
+  }));
 }
 export function hasTopEpisode(show, minRating) 
 {
@@ -33,3 +32,4 @@ export function getCreatorsFrom(series, country)
 export function sortByStartYear(series) {
   return [...series].sort((a, b) => a.startYear - b.startYear);
 }
+
